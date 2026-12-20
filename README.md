@@ -4,15 +4,13 @@ Cut is a simple collage editor for Windows: you import photos, cut out what you 
 
 ## Download
 
-⬇ **Download Cut for Windows** (Windows 10 and 11, 64-bit)
+**[⬇ Download Cut for Windows](https://github.com/rezamehala/cut/releases/latest/download/Cut-installation.exe)** (Windows 10 and 11, 64-bit)
 
-Run `Cut-installation.exe` and click the install button. No administrator rights needed.
+1. Run `Cut-installation.exe` and click the install button. No administrator rights needed.
+2. Open Cut from the desktop shortcut or the Start menu. `.cut` projects open with a double-click.
+3. Everything is included: the app and its 901 fonts, installed in a `fonts` folder next to `Cut.exe`. No internet connection needed.
 
-Open Cut from the desktop shortcut or the Start menu. `.cut` projects open with a double-click.
-
-Everything is included: the app and its 901 fonts, installed in a `fonts` folder next to `Cut.exe`. No internet connection needed.
-
-The first time, Windows may show “Windows protected your PC” because the app is not signed: click **More info**, then **Run anyway**.
+The first time, Windows may show "Windows protected your PC" because the app is not signed: click **More info**, then **Run anyway**.
 
 ## What Cut does
 
@@ -27,5 +25,7 @@ The first time, Windows may show “Windows protected your PC” because the app
 ## Uninstall
 
 Settings → Apps → Installed apps → Cut.
+
+---
 
 © 2026 Reza Mehala. All rights reserved.
