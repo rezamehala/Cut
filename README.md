@@ -14,7 +14,7 @@ Mac: **[Apple Silicon](https://github.com/rezamehala/Cut/releases/latest/downloa
 
 Free, for personal and commercial work. No account. Works offline. In English and French.
 
-<img src="images/features.webp" width="100%" alt="One flamingo photo turned into a poster in Cut: a filter is picked, the word pink is typed in several fonts, the background is removed so the flamingo stands in front of the word, then a light leak and a cross-stitch border are added">
+<img src="images/features.webp" width="100%" alt="cut it out: an astronaut is cut out of a NASA photo and leaves a hole in it, then Cut shows some of its 564 templates, 155 filters, 600+ fonts and 460 elements">
 
 </div>
 
@@ -24,39 +24,39 @@ Hold the mouse button and follow the edge. The piece comes off like a sticker, a
 
 In a hurry? **Remove background** does it in one click, on your own computer.
 
-<img src="images/cut-out.webp" width="100%" alt="A red petrol pump is traced with the scissors in Cut, then stands alone on a light blue poster under the words fill her up">
+<img src="images/cut-out.webp" width="100%" alt="In Cut, the freehand scissors follow the edge of an astronaut. The piece comes off with a white border and leaves its shape in the photo">
 
 ## Start from 564 templates
 
 379 posters, 155 magazine ads and 30 business cards. Every text and every photo can be changed. Click the heart to keep a design in your favourites, or save your own.
 
-<img src="images/posters.webp" width="100%" alt="Ten poster templates from Cut, in English and Arabic">
+<img src="images/posters.webp" width="100%" alt="Ten poster templates from Cut in English and Arabic: an unsent text message, before and after coffee, a domino tournament, a big stamp, a compulsory nap, a cyber café, a parrot, a yard cinema, a school of fish and a turtle">
 
-<img src="images/templates.webp" width="100%" alt="The template gallery, sorted by posters, magazine ads and business cards">
+<img src="images/templates.webp" width="100%" alt="The template gallery in Cut, open on ten favourites">
 
 ## Set the type
 
 Almost 700 fonts are included, Latin and Arabic. Stack the effects you like (outline, shadow, 3D block, label), or start from 25 ready-made styles.
 
-<img src="images/editor.webp" width="100%" alt="A poster open in Cut, with a large Arabic title selected and the list of fonts on the right">
+<img src="images/editor.webp" width="100%" alt="The domino tournament poster open in Cut, with its Arabic title selected and the list of fonts on the right">
 
 ## Pick a filter
 
 155 filters, sorted by style: 70s slides, film, riso print, pixel, neon, black and white. Set the strength with a slider. Your photo stays sharp, and grain is only added if you ask for it.
 
-<img src="images/filters.webp" width="100%" alt="A flamingo poster in Cut, with the filter panel open on the right">
+<img src="images/filters.webp" width="100%" alt="An astronaut photo in Cut with the Pink neon filter, next to the filter panel">
 
 ## Stick things on
 
 460 elements: cut-out objects, halftones, papers and tapes, cross-stitch motifs, film strips, light leaks. You can add your own too.
 
-<img src="images/elements.webp" width="100%" alt="The elements panel in Cut, open on a list of cut-out objects">
+<img src="images/elements.webp" width="100%" alt="The elements panel in Cut, open on blue cross-stitch animals, over the before and after coffee poster">
 
 ## Make a slideshow
 
 Your pages sit at the bottom of the screen. Drag to reorder them, start from ten ready-made layouts, then press `F5` to present full screen.
 
-<img src="images/slideshow.webp" width="100%" alt="A slideshow in Cut, with the page thumbnails at the bottom">
+<img src="images/slideshow.webp" width="100%" alt="A slideshow in Cut, open on a blue page that says no strings attached, with the page thumbnails at the bottom">
 
 ## Also inside
 
@@ -157,7 +157,7 @@ Tested on Ubuntu 22.04 and 24.04.
 
 ## Credits
 
-Many of the photos in the templates come from [DOCUMERICA](https://archive.org/details/documerica_photos), a 1970s photo project kept by the US National Archives, in the public domain.
+Many of the photos in the templates come from [DOCUMERICA](https://archive.org/details/documerica_photos), a 1970s photo project kept by the US National Archives, in the public domain. The astronaut on this page is NASA photo [S84-27562](https://images.nasa.gov/details/S84-27562), taken in 1984.
 
 ---
 
