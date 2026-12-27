@@ -4,12 +4,13 @@
 
 # Cut
 
-**The collage and poster editor for Windows and Mac.**<br>
+**The collage and poster editor for Windows, Mac and Linux.**<br>
 Cut things out, stack them, add type, export.
 
 ### [Download for Windows](https://github.com/rezamehala/Cut/releases/latest/download/Cut-installation.exe)
 
-Mac: **[Apple Silicon](https://github.com/rezamehala/Cut/releases/latest/download/Cut-Mac-Apple-Silicon.zip)** or **[Intel](https://github.com/rezamehala/Cut/releases/latest/download/Cut-Mac-Intel.zip)** · [What's new](https://github.com/rezamehala/Cut/releases/latest) · [First launch help](#install)
+Mac: **[Apple Silicon](https://github.com/rezamehala/Cut/releases/latest/download/Cut-Mac-Apple-Silicon.zip)** or **[Intel](https://github.com/rezamehala/Cut/releases/latest/download/Cut-Mac-Intel.zip)** · Linux: **[AppImage](https://github.com/rezamehala/Cut/releases/latest/download/Cut-Linux-x86_64.AppImage)**<br>
+[What's new](https://github.com/rezamehala/Cut/releases/latest) · [First launch help](#install)
 
 Free, for personal and commercial work. No account. Works offline. In English and French.
 
@@ -115,6 +116,26 @@ xattr -dr com.apple.quarantine /Applications/Cut.app
 
 </details>
 
+### Linux (64-bit)
+
+1. [Download](https://github.com/rezamehala/Cut/releases/latest/download/Cut-Linux-x86_64.AppImage) `Cut-Linux-x86_64.AppImage` (about 345 MB) and put it in a folder of your own, for example your home folder.
+2. Right-click the file, open **Properties** and allow it to run as a program.
+3. Double-click it. There is nothing to extract or install.
+
+<details>
+<summary>Prefer the terminal?</summary>
+
+<br>
+
+```
+chmod +x Cut-Linux-x86_64.AppImage
+./Cut-Linux-x86_64.AppImage
+```
+
+</details>
+
+Tested on Ubuntu 22.04 and 24.04.
+
 <details>
 <summary>Uninstall</summary>
 
@@ -122,6 +143,7 @@ xattr -dr com.apple.quarantine /Applications/Cut.app
 
 - **Windows:** Settings → Apps → Installed apps → Cut.
 - **Mac:** drag `Cut` from Applications to the Trash.
+- **Linux:** delete the `.AppImage` file.
 
 </details>
 
