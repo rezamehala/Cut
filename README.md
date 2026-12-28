@@ -14,7 +14,7 @@ Mac: **[Apple Silicon](https://github.com/rezamehala/Cut/releases/latest/downloa
 
 Free, for personal and commercial work. No account. Works offline. In English and French.
 
-<img src="images/features.webp" width="100%" alt="cut it out: an astronaut is cut out of a NASA photo and leaves a hole in it, then Cut shows some of its 564 templates, 155 filters, 600+ fonts and 460 elements">
+<img src="images/features.webp" width="100%" alt="cut it out: an astronaut is cut out of a NASA photo and leaves a hole in it, then Cut shows some of its 738 templates, 171 filters, 600+ fonts and 460 elements">
 
 </div>
 
@@ -26,23 +26,23 @@ In a hurry? **Remove background** does it in one click, on your own computer.
 
 <img src="images/cut-out.webp" width="100%" alt="In Cut, the freehand scissors follow the edge of an astronaut. The piece comes off with a white border and leaves its shape in the photo">
 
-## Start from 564 templates
+## Start from 738 templates
 
-379 posters, 155 magazine ads and 30 business cards. Every text and every photo can be changed. Click the heart to keep a design in your favourites, or save your own.
+499 posters, 155 magazine ads, 60 two-sided business cards, plus stories, square posts, postcards, invitations, menus and tickets. Every text and every photo can be changed. Click the heart to keep a design in your favourites, or save your own.
 
-<img src="images/posters.webp" width="100%" alt="Ten poster templates from Cut in English and Arabic: an unsent text message, before and after coffee, a domino tournament, a big stamp, a compulsory nap, a cyber café, a parrot, a yard cinema, a school of fish and a turtle">
+<img src="images/posters.webp" width="100%" alt="Ten poster templates from Cut in English and Arabic: a little market made of paper cut-outs, a Monday that stopped responding, a yard sale form, a domino tournament, hennaed hands, a departure board, a pomegranate, a papaya, a scooter drawn with a marker and a coffee pot pouring words">
 
 <img src="images/templates.webp" width="100%" alt="The template gallery in Cut, open on ten favourites">
 
 ## Set the type
 
-Almost 700 fonts are included, Latin and Arabic. Stack the effects you like (outline, shadow, 3D block, label), or start from 25 ready-made styles.
+Almost 700 fonts are included, Latin and Arabic. Stack the effects you like (outline, shadow, 3D block, label), send a line of text along a winding path, or start from 25 ready-made styles.
 
 <img src="images/editor.webp" width="100%" alt="The domino tournament poster open in Cut, with its Arabic title selected and the list of fonts on the right">
 
 ## Pick a filter
 
-155 filters, sorted by style: 70s slides, film, riso print, pixel, neon, black and white. Set the strength with a slider. Your photo stays sharp, and grain is only added if you ask for it.
+171 filters, sorted by style: 70s slides, film, riso print, two inks, pixel, neon, black and white. Three of the new ones redraw your photo in ink dots, in text characters or in light bulbs. Set the strength with a slider. Your photo stays sharp, and grain is only added if you ask for it.
 
 <img src="images/filters.webp" width="100%" alt="An astronaut photo in Cut with the Pink neon filter, next to the filter panel">
 
@@ -157,7 +157,7 @@ Tested on Ubuntu 22.04 and 24.04.
 
 ## Credits
 
-Many of the photos in the templates come from [DOCUMERICA](https://archive.org/details/documerica_photos), a 1970s photo project kept by the US National Archives, in the public domain. The astronaut on this page is NASA photo [S84-27562](https://images.nasa.gov/details/S84-27562), taken in 1984.
+Many of the photos in the templates come from [DOCUMERICA](https://archive.org/details/documerica_photos), a 1970s photo project kept by the US National Archives, in the public domain. The astronaut on this page is NASA photo [S84-27562](https://images.nasa.gov/details/S84-27562), taken in 1984. Newer templates use photos and objects from NASA (public domain), and from the WordPress Photo Directory, the Cleveland Museum of Art and The Met (all CC0). None of them endorse Cut.
 
 ---
 
