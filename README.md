@@ -9,7 +9,7 @@ Cut things out, stack them, add type, export.
 
 ### [Download for Windows](https://github.com/rezamehala/Cut/releases/latest/download/Cut-installation.exe)
 
-Mac: **[Apple Silicon](https://github.com/rezamehala/Cut/releases/latest/download/Cut-Mac-Apple-Silicon.zip)** or **[Intel](https://github.com/rezamehala/Cut/releases/latest/download/Cut-Mac-Intel.zip)** · Linux: **[AppImage](https://github.com/rezamehala/Cut/releases/latest/download/Cut-Linux-x86_64.AppImage)**<br>
+Mac: **[Apple Silicon](https://github.com/rezamehala/Cut/releases/latest/download/Cut-Mac-Apple-Silicon.zip)** or **[Intel](https://github.com/rezamehala/Cut/releases/latest/download/Cut-Mac-Intel.zip)** · Linux: **[Download](https://github.com/rezamehala/Cut/releases/latest/download/Cut-Linux-x86_64.tar.gz)**<br>
 [What's new](https://github.com/rezamehala/Cut/releases/latest) · [First launch help](#install)
 
 Free, for personal and commercial work. No account. Works offline. In English and French.
@@ -132,19 +132,32 @@ xattr -dr com.apple.quarantine /Applications/Cut.app
 
 ### Linux (64-bit)
 
-1. [Download](https://github.com/rezamehala/Cut/releases/latest/download/Cut-Linux-x86_64.AppImage) `Cut-Linux-x86_64.AppImage` (about 380 MB) and put it in a folder of your own, for example your home folder.
-2. Right-click the file, open **Properties** and allow it to run as a program.
-3. Double-click it. There is nothing to extract or install.
+1. [Download](https://github.com/rezamehala/Cut/releases/latest/download/Cut-Linux-x86_64.tar.gz) `Cut-Linux-x86_64.tar.gz` (about 380 MB).
+2. Open a terminal in the folder where you saved it, then run:
+
+```
+tar xzf Cut-Linux-x86_64.tar.gz
+cd Cut-Linux-x86_64
+./install.sh
+```
+
+3. Search for "Cut" in your applications.
+
+Cut is installed for your account only, no `sudo` needed. You can then delete the archive and the extracted folder.
 
 <details>
-<summary>Prefer the terminal?</summary>
+<summary>Prefer to run it without installing?</summary>
 
 <br>
+
+[Download the AppImage](https://github.com/rezamehala/Cut/releases/latest/download/Cut-Linux-x86_64.AppImage) alone, put it in a folder of your own, allow it to run as a program in its **Properties**, then double-click it. From a terminal:
 
 ```
 chmod +x Cut-Linux-x86_64.AppImage
 ./Cut-Linux-x86_64.AppImage
 ```
+
+It will not appear in your applications menu.
 
 </details>
 
@@ -157,7 +170,13 @@ Tested on Ubuntu 22.04 and 24.04.
 
 - **Windows:** Settings → Apps → Installed apps → Cut.
 - **Mac:** drag `Cut` from Applications to the Trash.
-- **Linux:** delete the `.AppImage` file.
+- **Linux:** run `./install.sh --uninstall` from the extracted folder. If you deleted that folder, run the command below. If you only used the AppImage, delete the file.
+
+```
+rm -r ~/.local/share/cut-app ~/.local/share/applications/cut-app.desktop
+```
+
+Your projects are kept in every case.
 
 </details>
 
