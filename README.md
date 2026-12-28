@@ -22,7 +22,7 @@ Free, for personal and commercial work. No account. Works offline. In English an
 
 Hold the mouse button and follow the edge. The piece comes off like a sticker, and you put it wherever you want. You can also cut point by point or along a smooth curve.
 
-In a hurry? **Remove background** does it in one click, on your own computer.
+In a hurry? **Remove background** does it in one click, on your own computer. If a piece is missing or left over, open **Refine**: click an object to keep it or remove it, or fix the edge with a brush.
 
 <img src="images/cut-out.webp" width="100%" alt="In Cut, the freehand scissors follow the edge of an astronaut. The piece comes off with a white border and leaves its shape in the photo">
 
@@ -36,15 +36,29 @@ In a hurry? **Remove background** does it in one click, on your own computer.
 
 ## Set the type
 
-Almost 700 fonts are included, Latin and Arabic. Stack the effects you like (outline, shadow, 3D block, label), send a line of text along a winding path, or start from 25 ready-made styles.
+Almost 700 fonts are included, Latin and Arabic, and you can import your own (TTF, OTF, WOFF, WOFF2). Stack the effects you like (outline, shadow, 3D block, label), send a line of text along a winding path, or start from 25 ready-made styles.
 
 <img src="images/editor.webp" width="100%" alt="The domino tournament poster open in Cut, with its Arabic title selected and the list of fonts on the right">
 
 ## Pick a filter
 
-171 filters, sorted by style: 70s slides, film, riso print, two inks, pixel, neon, black and white. Three of the new ones redraw your photo in ink dots, in text characters or in light bulbs. Set the strength with a slider. Your photo stays sharp, and grain is only added if you ask for it.
+171 filters, sorted by style: 70s slides, film, riso print, two inks, pixel, neon, black and white. Three of them redraw your photo in ink dots, in text characters or in light bulbs. Set the strength with a slider. Your photo stays sharp, and grain is only added if you ask for it.
 
 <img src="images/filters.webp" width="100%" alt="An astronaut photo in Cut with the Pink neon filter, next to the filter panel">
+
+## Grade your photos
+
+Brighten a photo and keep the detail in the sky. Then go as far as you like:
+
+- **Light:** exposure, contrast, highlights, shadows, whites and blacks, with a live histogram.
+- **Curve:** one for the whole photo, plus red, green and blue.
+- **Colour mixer:** change one colour and leave the others alone. Eight to pick from.
+- **Colour grading:** three wheels to tint the shadows, the midtones and the highlights.
+- **Detail:** vibrance, clarity, texture and dehaze.
+
+## Change a colour everywhere
+
+**Project colours** lists every colour in your design. Change one, and it changes in every text, shape and background, on every page. Photos and locked layers keep theirs. One undo brings it all back.
 
 ## Stick things on
 
@@ -61,7 +75,7 @@ Your pages sit at the bottom of the screen. Drag to reorder them, start from ten
 ## Also inside
 
 - **Layouts:** single image, two-sided card, carousel or slideshow, for social media and for print.
-- **Photo tools:** crop, exposure, contrast, duotone, blur, blend modes, magic wand.
+- **Photo tools:** crop, duotone, blur, blend modes, magic wand.
 - **Drawing:** shapes, pencil, pastel, marker, pen, airbrush.
 - **Guides:** magnetic alignment, grid, rule of thirds, golden ratio.
 - **Export:** PNG, JPEG or PDF. Save as a `.cut` file to come back to it later.
@@ -91,7 +105,7 @@ On a Mac, use `Cmd` instead of `Ctrl`.
 
 ### Windows 10 and 11 (64-bit)
 
-1. [Download](https://github.com/rezamehala/Cut/releases/latest/download/Cut-installation.exe) and run `Cut-installation.exe` (about 335 MB). No administrator rights needed.
+1. [Download](https://github.com/rezamehala/Cut/releases/latest/download/Cut-installation.exe) and run `Cut-installation.exe` (about 370 MB). No administrator rights needed.
 2. Open Cut from the desktop or the Start menu.
 
 > **"Windows protected your PC"?** The app is not signed yet. Click **More info**, then **Run anyway**.
@@ -118,7 +132,7 @@ xattr -dr com.apple.quarantine /Applications/Cut.app
 
 ### Linux (64-bit)
 
-1. [Download](https://github.com/rezamehala/Cut/releases/latest/download/Cut-Linux-x86_64.AppImage) `Cut-Linux-x86_64.AppImage` (about 345 MB) and put it in a folder of your own, for example your home folder.
+1. [Download](https://github.com/rezamehala/Cut/releases/latest/download/Cut-Linux-x86_64.AppImage) `Cut-Linux-x86_64.AppImage` (about 380 MB) and put it in a folder of your own, for example your home folder.
 2. Right-click the file, open **Properties** and allow it to run as a program.
 3. Double-click it. There is nothing to extract or install.
 
