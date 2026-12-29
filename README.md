@@ -18,11 +18,19 @@ Free, for personal and commercial work. No account. Works offline. In English an
 
 </div>
 
+## New in 1.7: Remove background, rebuilt
+
+<img src="images/remove-background.webp" width="100%" alt="In Cut, a line drawn over the white cat keeps it and removes the black cat next to it. Then a glass of iced coffee is kept without the hand holding it: painting over the hand rebuilds the glass, and circling a leftover bit next to the straw removes it">
+
+- **Keep the one you want.** Click it or draw a line over it, then press **Remove the rest**. It works on group photos too.
+- **Something in the way?** Pick **Repair** and paint over a hand or a cable. Cut rebuilds what was behind it.
+- **A bit left over?** Zoom in and circle it, or use the brush, down to one pixel.
+
 ## Cut it out
 
 Hold the mouse button and follow the edge. The piece comes off like a sticker, and you put it wherever you want. You can also cut point by point or along a smooth curve.
 
-In a hurry? **Remove background** does it in one click, on your own computer. If a piece is missing or left over, open **Refine**: click an object to keep it or remove it, or fix the edge with a brush.
+In a hurry? **Remove background** does it for you, on your own computer.
 
 <img src="images/cut-out.webp" width="100%" alt="In Cut, the freehand scissors follow the edge of an astronaut. The piece comes off with a white border and leaves its shape in the photo">
 
