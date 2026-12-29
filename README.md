@@ -14,7 +14,7 @@ Mac: **[Apple Silicon](https://github.com/rezamehala/Cut/releases/latest/downloa
 
 Free, for personal and commercial work. No account. Works offline. In English and French.
 
-<img src="images/features.webp" width="100%" alt="cut it out: an astronaut is cut out of a NASA photo and leaves a hole in it, then Cut shows some of its 738 templates, 171 filters, 600+ fonts and 460 elements">
+<img src="images/features.webp" width="100%" alt="cut it out: an astronaut is cut out of a NASA photo and leaves a hole in it, then Cut shows some of its 768 templates, 171 filters, 600+ fonts and 460 elements">
 
 </div>
 
@@ -34,9 +34,9 @@ In a hurry? **Remove background** does it for you, on your own computer.
 
 <img src="images/cut-out.webp" width="100%" alt="In Cut, the freehand scissors follow the edge of an astronaut. The piece comes off with a white border and leaves its shape in the photo">
 
-## Start from 738 templates
+## Start from 768 templates
 
-499 posters, 155 magazine ads, 60 two-sided business cards, plus stories, square posts, postcards, invitations, menus and tickets. Every text and every photo can be changed. Click the heart to keep a design in your favourites, or save your own.
+529 posters, 155 magazine ads, 60 two-sided business cards, plus stories, square posts, postcards, invitations, menus and tickets. Every text and every photo can be changed. Click the heart to keep a design in your favourites, or save your own.
 
 <img src="images/posters.webp" width="100%" alt="Ten poster templates from Cut in English and Arabic: a little market made of paper cut-outs, a Monday that stopped responding, a yard sale form, a domino tournament, hennaed hands, a departure board, a pomegranate, a papaya, a scooter drawn with a marker and a coffee pot pouring words">
 
@@ -113,7 +113,7 @@ On a Mac, use `Cmd` instead of `Ctrl`.
 
 ### Windows 10 and 11 (64-bit)
 
-1. [Download](https://github.com/rezamehala/Cut/releases/latest/download/Cut-installation.exe) and run `Cut-installation.exe` (about 370 MB). No administrator rights needed.
+1. [Download](https://github.com/rezamehala/Cut/releases/latest/download/Cut-installation.exe) and run `Cut-installation.exe` (about 680 MB). No administrator rights needed.
 2. Open Cut from the desktop or the Start menu.
 
 > **"Windows protected your PC"?** The app is not signed yet. Click **More info**, then **Run anyway**.
@@ -140,7 +140,7 @@ xattr -dr com.apple.quarantine /Applications/Cut.app
 
 ### Linux (64-bit)
 
-1. [Download](https://github.com/rezamehala/Cut/releases/latest/download/Cut-Linux-x86_64.tar.gz) `Cut-Linux-x86_64.tar.gz` (about 380 MB).
+1. [Download](https://github.com/rezamehala/Cut/releases/latest/download/Cut-Linux-x86_64.tar.gz) `Cut-Linux-x86_64.tar.gz` (about 700 MB).
 2. Open a terminal in the folder where you saved it, then run:
 
 ```
